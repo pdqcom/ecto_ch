@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add `Ecto.Adapters.ClickHouse.API.external_table/1` and `Ecto.Queryable` for `Ch.ExternalTable` so Ecto queries can bind ClickHouse external tables directly in query parameters.
+
 ## 0.9.4 (2026-05-30)
 
 - Support the `:comment` column option in migrations (`create`, `add`, and `modify`), which was previously silently ignored https://github.com/plausible/ecto_ch/pull/282
